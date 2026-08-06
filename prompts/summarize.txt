@@ -1,0 +1,13 @@
+Summarize the following text.
+
+Focus on:
+
+- Main ideas
+- Key findings
+- Important conclusions
+
+Return concise bullet points.
+
+Text:
+
+{{text}}
